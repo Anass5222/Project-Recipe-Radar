@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: reciperadar-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: reciperadar
+      POSTGRES_USER: reciperadar
+      POSTGRES_PASSWORD: reciperadar_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - reciperadar_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U reciperadar -d reciperadar"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  reciperadar_pgdata:
