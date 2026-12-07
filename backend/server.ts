@@ -2,11 +2,31 @@ import "dotenv/config";
 import express, { Request, Response, Router } from "express";
 import connectDB from "./config/database";
 import authRoutes from "./routes/authRoutes";
+import testRoutes from "./routes/testRoutes";
+import pantryRoutes from "./routes/pantryRoutes";
+import favoriteMealRoutes from "./routes/favoriteMealRoutes";
+import groceryListRoutes from "./routes/groceryListRoutes";
+import dashboardRoutes from "./routes/dashboardRoutes";
+import notificationRoutes from "./routes/notificationRoutes";
+import workspaceRoutes from "./routes/workspaceRoutes";
+import {
+    checkExpiryNotifications,
+    startExpiryNotificationScheduler
+} from "./Services/expiryNotificationService";
+import aiRoutes from "./routes/aiRoutes";
 
 const app = express();
 
 app.use(express.json());
+app.use("/test", testRoutes);
 app.use("/auth", authRoutes);
+app.use("/pantry", pantryRoutes);
+app.use("/favorite-meals", favoriteMealRoutes);
+app.use("/grocery-lists", groceryListRoutes);
+app.use("/dashboard", dashboardRoutes);
+app.use("/notifications", notificationRoutes);
+app.use("/workspaces", workspaceRoutes);
+app.use("/ai", aiRoutes);
 
 // Home
 app.get("/", (req: Request, res: Response) => {
@@ -18,6 +38,9 @@ const startServer = async () => {
     try {
         await connectDB();
         const PORT = process.env.PORT || 3000;
+
+        startExpiryNotificationScheduler();
+        void checkExpiryNotifications();
 
          app.listen(PORT, () => {
           console.log(`Server is running on port ${PORT}`);
