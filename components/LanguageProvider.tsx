@@ -7,12 +7,12 @@ const originalText = new WeakMap<Text, string>();
 const dictionaries: Record<Exclude<Language, "en">, Record<string, string>> = {
   fr: {
     "YOUR KITCHEN COMPANION":"VOTRE COMPAGNON DE CUISINE", "Overview":"Vue d'ensemble", "My pantry":"Mon garde-manger", "Favorite meals":"Repas favoris", "Meal finder":"Trouver un repas", "Grocery list":"Liste de courses", "Notifications":"Notifications", "Household space":"Espace familial", "Catalog & aisles":"Catalogue et rayons", "People & roles":"Utilisateurs et rôles", "YOUR KITCHEN":"VOTRE CUISINE", "HOUSEHOLD":"FOYER", "Personal workspace":"Espace personnel", "A little kitchen wisdom":"Un conseil de cuisine", "Use what you have. Waste a little less. Enjoy a lot more.":"Utilisez ce que vous avez. Gaspillez moins. Savourez davantage.", "GOOD FOOD STARTS HERE":"LE BON GOÛT COMMENCE ICI", "Search your kitchen":"Rechercher dans votre cuisine", "Your kitchen overview":"Vue d'ensemble de votre cuisine", "Your profile":"Votre profil", "Household workspace":"Espace familial", "Made with care for your kitchen":"Conçu avec soin pour votre cuisine", "Search":"Rechercher", "Add item":"Ajouter un aliment", "Add ingredient":"Ajouter un ingrédient", "Save changes":"Enregistrer", "Cancel":"Annuler", "Edit":"Modifier", "Delete":"Supprimer", "Save":"Enregistrer", "Close":"Fermer", "All":"Tout", "In stock":"En stock", "Low stock":"Stock faible", "Out of stock":"Rupture de stock", "Ingredients":"Ingrédients", "Category":"Catégorie", "Quantity":"Quantité", "Status":"Statut", "Actions":"Actions", "Your pantry":"Votre garde-manger", "Your pantry has":"Votre garde-manger contient", "good things":"de bonnes choses", "PANTRY-FIRST INSPIRATION":"DES IDÉES À PARTIR DE VOTRE STOCK", "YOUR PANTRY TODAY":"VOTRE STOCK AUJOURD'HUI", "Edit ingredients":"Modifier les ingrédients", "Waste-conscious ideas":"Des idées anti-gaspillage", "PANTRY":"GARDE-MANGER", "MEALS":"REPAS", "GROCERY":"COURSES", "Profile":"Profil", "Log out":"Déconnexion", "Welcome back":"Bon retour", "Get started":"Commencer", "Log in":"Connexion", "Register":"S'inscrire", "Email":"E-mail", "Password":"Mot de passe", "Name":"Nom", "Home":"Accueil", "Dashboard":"Tableau de bord", "Meal ideas":"Idées de repas", "Shopping progress":"Progression des achats", "Mark all as read":"Tout marquer comme lu", "No notifications":"Aucune notification", "Add to grocery list":"Ajouter à la liste de courses", "Available":"Disponible", "Missing":"Manquant", "Produce":"Fruits et légumes", "Dairy & refrigerated":"Produits laitiers et frais", "Bakery & grains":"Boulangerie et céréales", "Pantry & canned goods":"Épicerie et conserves", "Household":"Produits ménagers",
-    "My dashboard":"Mon tableau de bord", "Household overview":"Vue du foyer", "Shared pantry":"Garde-manger partagé", "Shared meals":"Repas partagés", "Shared grocery list":"Liste de courses partagée", "Household members":"Membres du foyer", "Admin dashboard":"Tableau de bord administrateur", "User management":"Gestion des utilisateurs", "Catalog & categories":"Catalogue et catégories", "Workspaces":"Espaces de travail", "System activity":"Activité du système", "My grocery list":"Ma liste de courses", "Find something delicious":"Trouver une recette", "Open my pantry":"Ouvrir mon garde-manger", "Made from what you have":"Préparé avec ce que vous avez", "Less waste, more wonder":"Moins de gaspillage, plus de plaisir", "Your pantry at a glance":"Votre garde-manger en un coup d'œil", "A little snapshot of what's on hand.":"Un aperçu de vos aliments disponibles.", "View pantry":"Voir le garde-manger", "items need attention.":"articles nécessitent votre attention.", "Take a look before your next shop.":"Vérifiez avant vos prochaines courses.", "Review":"Vérifier", "A meal worth making":"Un repas qui vaut le détour", "A little inspiration from your kitchen.":"Un peu d'inspiration venue de votre cuisine.", "More ideas":"Plus d'idées", "PANTRY MATCH":"ADAPTÉ AU STOCK", "servings":"portions", "Explore meal ideas":"Explorer les idées de repas", "Shopping, made simple":"Les courses en toute simplicité", "Your current list is ready when you are.":"Votre liste est prête quand vous l'êtes.", "Open list":"Ouvrir la liste", "items picked up":"articles achetés", "A few recent updates":"Quelques nouveautés", "Stay in the loop with your kitchen.":"Restez informé de votre cuisine.", "See all":"Tout voir", "Add to pantry":"Ajouter au garde-manger", "Add to grocery list":"Ajouter à la liste de courses", "All items":"Tous les articles", "Vegetables":"Légumes", "Dairy & Eggs":"Produits laitiers et œufs", "Grains":"Céréales", "Canned goods":"Conserves", "INGREDIENT":"INGRÉDIENT", "CATEGORY":"CATÉGORIE", "QUANTITY":"QUANTITÉ", "STORAGE":"RANGEMENT", "STATUS":"STATUT", "BEST BEFORE":"À CONSOMMER AVANT", "Nothing in this corner":"Rien à afficher ici", "Try another search or add a new ingredient to your pantry.":"Essayez une autre recherche ou ajoutez un ingrédient.", "Showing":"Affichage de", "ingredients":"ingrédients", "Synced just now":"Synchronisé à l'instant", "A tiny tip for less food waste":"Une petite astuce anti-gaspillage", "Your storage spots":"Vos espaces de rangement", "items":"articles", "YOUR LITTLE RECIPE BOX":"VOTRE CARNET DE RECETTES", "Good food is meant":"Les bons repas sont faits", "to":"pour être", "shared.":"partagés.", "Your saved meals, ready for whenever inspiration strikes.":"Vos repas enregistrés, prêts quand l'inspiration arrive.", "Your kitchen, reimagined.":"Votre cuisine, réinventée.", "A fresh batch of ideas":"Une nouvelle série d'idées", "Demo recommendations":"Suggestions de démonstration", "YOU HAVE":"VOUS AVEZ", "YOU'LL NEED":"IL VOUS FAUT", "Save idea":"Enregistrer l'idée", "Saved":"Enregistré", "Add missing items":"Ajouter les articles manquants", "Added to list":"Ajouté à la liste", "A helpful starting point, not a strict recipe.":"Un point de départ utile, pas une recette stricte.", "Recent updates":"Activité récente", "Your latest kitchen activity.":"Votre dernière activité en cuisine.", "Personal details":"Informations personnelles", "Full name":"Nom complet", "Email address":"Adresse e-mail", "Household name":"Nom du foyer", "Your role":"Votre rôle", "Kitchen preferences":"Préférences culinaires", "Prefer quick meals":"Préférer les repas rapides", "Show low-stock reminders":"Afficher les alertes de stock faible", "Changes saved in this demo":"Modifications enregistrées dans cette démo", "Manage members":"Gérer les membres", "Better together,":"Ensemble, c'est mieux,", "one meal at a time.":"un repas à la fois.", "Keep everyone in the loop, from what's in the fridge to what's on the shopping list.":"Tenez tout le monde informé, du réfrigérateur à la liste de courses.", "Pantry items":"Articles en stock", "Favorite meals":"Repas favoris", "Open grocery items":"Articles à acheter", "Recent updates":"Activité récente", "Across your shared kitchen":"Dans votre cuisine partagée", "Ready to cook again":"Prêts à cuisiner", "Still to pick up":"À acheter", "Workspace activity":"Activité de l'espace", "People with access to this kitchen.":"Personnes ayant accès à cette cuisine.", "Manage people":"Gérer les personnes", "Meals saved":"Repas enregistrés", "Shopping items":"Articles de courses", "Low-stock alerts":"Alertes de stock faible", "Small, regular pantry updates make meal planning much easier for everyone.":"Des mises à jour régulières du stock facilitent la planification des repas.", "Your kitchen crew.":"Votre équipe en cuisine.", "Manage household access and keep everyone's role clear.":"Gérez les accès au foyer et les rôles de chacun.", "Invite someone":"Inviter une personne", "Total members":"Nombre total de membres", "In this workspace":"Dans cet espace", "Active accounts":"Comptes actifs", "Ready to collaborate":"Prêts à collaborer", "Invitations":"Invitations", "Waiting to join":"En attente", "Search people...":"Rechercher des personnes...", "Role-based access":"Accès selon le rôle", "PERSON":"PERSONNE", "ROLE":"RÔLE", "ACCESS":"ACCÈS", "Scoped access":"Accès limité", "No people found":"Aucune personne trouvée", "Try another name or email.":"Essayez un autre nom ou e-mail.", "household accounts":"comptes du foyer", "Demo role controls — not connected to authentication":"Rôles de démonstration — non reliés à l'authentification", "Coordinate shared pantry items, meal plans and grocery lists.":"Coordonnez le stock partagé, les repas et les courses.", "Manage workspace settings, user roles, categories and system-level activity.":"Gérez les paramètres, les rôles, les catégories et l'activité du système.", "Manage personal or shared ingredients, favorite meals and shopping.":"Gérez vos ingrédients, vos repas favoris et vos courses.", "Invite a household member":"Inviter un membre du foyer", "Add an email to the demo workspace. No real invitation is sent.":"Ajoutez un e-mail à l'espace de démonstration. Aucune invitation réelle ne sera envoyée.", "Add invite":"Ajouter l'invitation", "Cancel":"Annuler", "Sunday":"Dimanche", "December":"Décembre", "A fresh week,":"Une nouvelle semaine,", "a happy kitchen.":"une cuisine heureuse.", "Find your next favorite":"Trouvez votre prochain favori", "Shop only what's missing":"Achetez uniquement ce qui manque", "Create your free space":"Créer votre espace gratuit", "Start your kitchen journey":"Commencer votre aventure culinaire", "Explore the demo":"Explorer la démo", "How it works":"Comment ça marche", "What you can do":"Fonctionnalités", "A FRESH WAY TO PLAN YOUR MEALS":"UNE NOUVELLE FAÇON DE PLANIFIER VOS REPAS", "Your pantry, your meal ideas and your shopping list — all in one happy little place.":"Votre stock, vos idées de repas et votre liste de courses réunis au même endroit.", "A calmer kitchen starts here.":"Une cuisine plus sereine commence ici.", "Your pantry, sorted":"Votre garde-manger organisé", "Everything in your kitchen,":"Tout dans votre cuisine,", "working together.":"en harmonie.", "Know what's":"Sachez ce qui se trouve", "in your pantry.":"dans votre garde-manger.", "Turn leftovers":"Transformez les restes", "into lovely meals.":"en délicieux repas.", "Shop smarter":"Achetez plus intelligemment", "Lists that make":"Des listes qui ont", "sense in-store.":"du sens en magasin.", "Add what's on hand":"Ajoutez ce que vous avez", "Keep a simple, up-to-date list of your ingredients.":"Gardez une liste simple et à jour de vos ingrédients.", "Shop only what's missing":"Achetez seulement ce qui manque", "Build a tidy grocery list, organized by store aisle.":"Créez une liste de courses organisée par rayon.", "Let's get cooking":"À vos fourneaux", "Your kitchen has":"Votre cuisine a", "potential.":"du potentiel.", "Create your free space":"Créer votre espace gratuit"
+    "My dashboard":"Mon tableau de bord", "Household overview":"Vue du foyer", "Shared pantry":"Garde-manger partagé", "Shared meals":"Repas partagés", "Shared grocery list":"Liste de courses partagée", "Household members":"Membres du foyer", "Admin dashboard":"Tableau de bord administrateur", "User management":"Gestion des utilisateurs", "Catalog & categories":"Catalogue et catégories", "Workspaces":"Espaces de travail", "System activity":"Activité du système", "My grocery list":"Ma liste de courses", "Find something delicious":"Trouver une recette", "Open my pantry":"Ouvrir mon garde-manger", "Made from what you have":"Préparé avec ce que vous avez", "Less waste, more wonder":"Moins de gaspillage, plus de plaisir", "Your pantry at a glance":"Votre garde-manger en un coup d'œil", "A little snapshot of what's on hand.":"Un aperçu de vos aliments disponibles.", "View pantry":"Voir le garde-manger", "items need attention.":"articles nécessitent votre attention.", "Take a look before your next shop.":"Vérifiez avant vos prochaines courses.", "Review":"Vérifier", "A meal worth making":"Un repas qui vaut le détour", "A little inspiration from your kitchen.":"Un peu d'inspiration venue de votre cuisine.", "More ideas":"Plus d'idées", "PANTRY MATCH":"ADAPTÉ AU STOCK", "servings":"portions", "Explore meal ideas":"Explorer les idées de repas", "Shopping, made simple":"Les courses en toute simplicité", "Your current list is ready when you are.":"Votre liste est prête quand vous l'êtes.", "Open list":"Ouvrir la liste", "items picked up":"articles achetés", "A few recent updates":"Quelques nouveautés", "Stay in the loop with your kitchen.":"Restez informé de votre cuisine.", "See all":"Tout voir", "Add to pantry":"Ajouter au garde-manger",  "All items":"Tous les articles", "Vegetables":"Légumes", "Dairy & Eggs":"Produits laitiers et œufs", "Grains":"Céréales", "Canned goods":"Conserves", "INGREDIENT":"INGRÉDIENT", "CATEGORY":"CATÉGORIE", "QUANTITY":"QUANTITÉ", "STORAGE":"RANGEMENT", "STATUS":"STATUT", "BEST BEFORE":"À CONSOMMER AVANT", "Nothing in this corner":"Rien à afficher ici", "Try another search or add a new ingredient to your pantry.":"Essayez une autre recherche ou ajoutez un ingrédient.", "Showing":"Affichage de", "ingredients":"ingrédients", "Synced just now":"Synchronisé à l'instant", "A tiny tip for less food waste":"Une petite astuce anti-gaspillage", "Your storage spots":"Vos espaces de rangement", "items":"articles", "YOUR LITTLE RECIPE BOX":"VOTRE CARNET DE RECETTES", "Good food is meant":"Les bons repas sont faits", "to":"pour être", "shared.":"partagés.", "Your saved meals, ready for whenever inspiration strikes.":"Vos repas enregistrés, prêts quand l'inspiration arrive.", "Your kitchen, reimagined.":"Votre cuisine, réinventée.", "A fresh batch of ideas":"Une nouvelle série d'idées", "Demo recommendations":"Suggestions de démonstration", "YOU HAVE":"VOUS AVEZ", "YOU'LL NEED":"IL VOUS FAUT", "Save idea":"Enregistrer l'idée", "Saved":"Enregistré", "Add missing items":"Ajouter les articles manquants", "Added to list":"Ajouté à la liste", "A helpful starting point, not a strict recipe.":"Un point de départ utile, pas une recette stricte.", "Recent updates":"Activité récente", "Your latest kitchen activity.":"Votre dernière activité en cuisine.", "Personal details":"Informations personnelles", "Full name":"Nom complet", "Email address":"Adresse e-mail", "Household name":"Nom du foyer", "Your role":"Votre rôle", "Kitchen preferences":"Préférences culinaires", "Prefer quick meals":"Préférer les repas rapides", "Show low-stock reminders":"Afficher les alertes de stock faible", "Changes saved in this demo":"Modifications enregistrées dans cette démo", "Manage members":"Gérer les membres", "Better together,":"Ensemble, c'est mieux,", "one meal at a time.":"un repas à la fois.", "Keep everyone in the loop, from what's in the fridge to what's on the shopping list.":"Tenez tout le monde informé, du réfrigérateur à la liste de courses.", "Pantry items":"Articles en stock",  "Open grocery items":"Articles à acheter",  "Across your shared kitchen":"Dans votre cuisine partagée", "Ready to cook again":"Prêts à cuisiner", "Still to pick up":"À acheter", "Workspace activity":"Activité de l'espace", "People with access to this kitchen.":"Personnes ayant accès à cette cuisine.", "Manage people":"Gérer les personnes", "Meals saved":"Repas enregistrés", "Shopping items":"Articles de courses", "Low-stock alerts":"Alertes de stock faible", "Small, regular pantry updates make meal planning much easier for everyone.":"Des mises à jour régulières du stock facilitent la planification des repas.", "Your kitchen crew.":"Votre équipe en cuisine.", "Manage household access and keep everyone's role clear.":"Gérez les accès au foyer et les rôles de chacun.", "Invite someone":"Inviter une personne", "Total members":"Nombre total de membres", "In this workspace":"Dans cet espace", "Active accounts":"Comptes actifs", "Ready to collaborate":"Prêts à collaborer", "Invitations":"Invitations", "Waiting to join":"En attente", "Search people...":"Rechercher des personnes...", "Role-based access":"Accès selon le rôle", "PERSON":"PERSONNE", "ROLE":"RÔLE", "ACCESS":"ACCÈS", "Scoped access":"Accès limité", "No people found":"Aucune personne trouvée", "Try another name or email.":"Essayez un autre nom ou e-mail.", "household accounts":"comptes du foyer", "Demo role controls — not connected to authentication":"Rôles de démonstration — non reliés à l'authentification", "Coordinate shared pantry items, meal plans and grocery lists.":"Coordonnez le stock partagé, les repas et les courses.", "Manage workspace settings, user roles, categories and system-level activity.":"Gérez les paramètres, les rôles, les catégories et l'activité du système.", "Manage personal or shared ingredients, favorite meals and shopping.":"Gérez vos ingrédients, vos repas favoris et vos courses.", "Invite a household member":"Inviter un membre du foyer", "Add an email to the demo workspace. No real invitation is sent.":"Ajoutez un e-mail à l'espace de démonstration. Aucune invitation réelle ne sera envoyée.", "Add invite":"Ajouter l'invitation",  "Sunday":"Dimanche", "December":"Décembre", "A fresh week,":"Une nouvelle semaine,", "a happy kitchen.":"une cuisine heureuse.", "Find your next favorite":"Trouvez votre prochain favori", "Shop only what's missing":"Achetez uniquement ce qui manque", "Create your free space":"Créer votre espace gratuit", "Start your kitchen journey":"Commencer votre aventure culinaire", "Explore the demo":"Explorer la démo", "How it works":"Comment ça marche", "What you can do":"Fonctionnalités", "A FRESH WAY TO PLAN YOUR MEALS":"UNE NOUVELLE FAÇON DE PLANIFIER VOS REPAS", "Your pantry, your meal ideas and your shopping list — all in one happy little place.":"Votre stock, vos idées de repas et votre liste de courses réunis au même endroit.", "A calmer kitchen starts here.":"Une cuisine plus sereine commence ici.", "Your pantry, sorted":"Votre garde-manger organisé", "Everything in your kitchen,":"Tout dans votre cuisine,", "working together.":"en harmonie.", "Know what's":"Sachez ce qui se trouve", "in your pantry.":"dans votre garde-manger.", "Turn leftovers":"Transformez les restes", "into lovely meals.":"en délicieux repas.", "Shop smarter":"Achetez plus intelligemment", "Lists that make":"Des listes qui ont", "sense in-store.":"du sens en magasin.", "Add what's on hand":"Ajoutez ce que vous avez", "Keep a simple, up-to-date list of your ingredients.":"Gardez une liste simple et à jour de vos ingrédients.",  "Build a tidy grocery list, organized by store aisle.":"Créez une liste de courses organisée par rayon.", "Let's get cooking":"À vos fourneaux", "Your kitchen has":"Votre cuisine a", "potential.":"du potentiel."
 
   },
   ar: {
     "YOUR KITCHEN COMPANION":"رفيقك في المطبخ", "Overview":"نظرة عامة", "My pantry":"مخزني الغذائي", "Favorite meals":"وجباتي المفضلة", "Meal finder":"اقتراح الوجبات", "Grocery list":"قائمة التسوق", "Notifications":"الإشعارات", "Household space":"مساحة الأسرة", "Catalog & aisles":"التصنيفات والأقسام", "People & roles":"المستخدمون والأدوار", "YOUR KITCHEN":"مطبخك", "HOUSEHOLD":"الأسرة", "Personal workspace":"مساحتي الشخصية", "A little kitchen wisdom":"نصيحة للمطبخ", "Use what you have. Waste a little less. Enjoy a lot more.":"استخدم ما لديك، وقلل الهدر، واستمتع أكثر.", "GOOD FOOD STARTS HERE":"الطعام اللذيذ يبدأ من هنا", "Search your kitchen":"ابحث في مطبخك", "Your kitchen overview":"نظرة عامة على مطبخك", "Your profile":"ملفك الشخصي", "Household workspace":"مساحة الأسرة", "Made with care for your kitchen":"صُمم بعناية لمطبخك", "Search":"بحث", "Add item":"إضافة عنصر", "Add ingredient":"إضافة مكوّن", "Save changes":"حفظ التغييرات", "Cancel":"إلغاء", "Edit":"تعديل", "Delete":"حذف", "Save":"حفظ", "Close":"إغلاق", "All":"الكل", "In stock":"متوفر", "Low stock":"مخزون منخفض", "Out of stock":"نفد المخزون", "Ingredients":"المكونات", "Category":"الفئة", "Quantity":"الكمية", "Status":"الحالة", "Actions":"الإجراءات", "Your pantry":"مخزنك الغذائي", "Your pantry has":"مخزنك يحتوي على", "good things":"أشياء رائعة", "PANTRY-FIRST INSPIRATION":"أفكار من مكوناتك المتوفرة", "YOUR PANTRY TODAY":"مخزونك اليوم", "Edit ingredients":"تعديل المكونات", "Waste-conscious ideas":"أفكار للحد من هدر الطعام", "Profile":"الملف الشخصي", "Log out":"تسجيل الخروج", "Welcome back":"مرحباً بعودتك", "Get started":"ابدأ الآن", "Log in":"تسجيل الدخول", "Register":"إنشاء حساب", "Email":"البريد الإلكتروني", "Password":"كلمة المرور", "Name":"الاسم", "Home":"الرئيسية", "Dashboard":"لوحة التحكم", "Meal ideas":"أفكار الوجبات", "Shopping progress":"تقدم التسوق", "Mark all as read":"تحديد الكل كمقروء", "No notifications":"لا توجد إشعارات", "Add to grocery list":"أضف إلى قائمة التسوق", "Available":"متوفر", "Missing":"غير متوفر", "Produce":"الخضروات والفواكه", "Dairy & refrigerated":"الألبان والمنتجات المبردة", "Bakery & grains":"المخبوزات والحبوب", "Pantry & canned goods":"المؤونة والمعلبات", "Household":"مستلزمات المنزل",
-    "My dashboard":"لوحة التحكم الخاصة بي", "Household overview":"نظرة عامة على الأسرة", "Shared pantry":"المخزن المشترك", "Shared meals":"الوجبات المشتركة", "Shared grocery list":"قائمة التسوق المشتركة", "Household members":"أفراد الأسرة", "Admin dashboard":"لوحة تحكم المسؤول", "User management":"إدارة المستخدمين", "Catalog & categories":"الكتالوج والفئات", "Workspaces":"مساحات العمل", "System activity":"نشاط النظام", "My grocery list":"قائمة التسوق الخاصة بي", "Find something delicious":"اكتشف وصفة شهية", "Open my pantry":"افتح مخزني الغذائي", "Made from what you have":"محضّر مما لديك", "Less waste, more wonder":"هدر أقل ومتعة أكثر", "Your pantry at a glance":"نظرة سريعة على مخزونك", "A little snapshot of what's on hand.":"لمحة عن المكونات المتوفرة لديك.", "View pantry":"عرض المخزن", "items need attention.":"عناصر تحتاج إلى الانتباه.", "Take a look before your next shop.":"تحقق منها قبل التسوق القادم.", "Review":"مراجعة", "A meal worth making":"وجبة تستحق التحضير", "A little inspiration from your kitchen.":"قليل من الإلهام من مطبخك.", "More ideas":"المزيد من الأفكار", "PANTRY MATCH":"مطابقة المخزون", "servings":"حصص", "Explore meal ideas":"استكشف أفكار الوجبات", "Shopping, made simple":"التسوق أصبح أسهل", "Your current list is ready when you are.":"قائمتك الحالية جاهزة متى أردت.", "Open list":"افتح القائمة", "items picked up":"عناصر تم شراؤها", "A few recent updates":"آخر التحديثات", "Stay in the loop with your kitchen.":"تابع كل جديد في مطبخك.", "See all":"عرض الكل", "Add to pantry":"إضافة إلى المخزن", "All items":"كل العناصر", "Vegetables":"الخضروات", "Dairy & Eggs":"الألبان والبيض", "Grains":"الحبوب", "Canned goods":"المعلبات", "INGREDIENT":"المكوّن", "CATEGORY":"الفئة", "QUANTITY":"الكمية", "STORAGE":"التخزين", "STATUS":"الحالة", "BEST BEFORE":"يفضل الاستهلاك قبل", "Nothing in this corner":"لا توجد عناصر هنا", "Try another search or add a new ingredient to your pantry.":"جرّب بحثاً آخر أو أضف مكوناً جديداً إلى مخزنك.", "Showing":"عرض", "ingredients":"مكونات", "Synced just now":"تمت المزامنة الآن", "A tiny tip for less food waste":"نصيحة صغيرة لتقليل هدر الطعام", "Your storage spots":"أماكن التخزين", "items":"عناصر", "YOUR LITTLE RECIPE BOX":"دفتر وصفاتك الصغير", "Good food is meant":"الطعام اللذيذ صُنع", "to":"من أجل", "shared.":"المشاركة.", "Your saved meals, ready for whenever inspiration strikes.":"وجباتك المحفوظة جاهزة عندما يأتيك الإلهام.", "Your kitchen, reimagined.":"مطبخك بصورة جديدة.", "A fresh batch of ideas":"مجموعة جديدة من الأفكار", "Demo recommendations":"اقتراحات تجريبية", "YOU HAVE":"لديك", "YOU'LL NEED":"ستحتاج إلى", "Save idea":"حفظ الفكرة", "Saved":"تم الحفظ", "Add missing items":"إضافة العناصر الناقصة", "Added to list":"أضيفت إلى القائمة", "A helpful starting point, not a strict recipe.":"اقتراح مفيد للبدء وليس وصفة إلزامية.", "Recent updates":"آخر التحديثات", "Your latest kitchen activity.":"أحدث أنشطة مطبخك.", "Personal details":"البيانات الشخصية", "Full name":"الاسم الكامل", "Email address":"البريد الإلكتروني", "Household name":"اسم الأسرة", "Your role":"دورك", "Kitchen preferences":"تفضيلات المطبخ", "Prefer quick meals":"تفضيل الوجبات السريعة", "Show low-stock reminders":"إظهار تنبيهات انخفاض المخزون", "Changes saved in this demo":"تم حفظ التغييرات في النسخة التجريبية", "Manage members":"إدارة الأعضاء", "Better together,":"معاً نكون أفضل،", "one meal at a time.":"وجبة بعد وجبة.", "Keep everyone in the loop, from what's in the fridge to what's on the shopping list.":"أبقِ الجميع على اطلاع بما في الثلاجة وقائمة التسوق.", "Pantry items":"عناصر المخزن", "Open grocery items":"عناصر التسوق المفتوحة", "Recent updates":"التحديثات الأخيرة", "Across your shared kitchen":"في مطبخكم المشترك", "Ready to cook again":"جاهزة للطهي مجدداً", "Still to pick up":"لا تزال بحاجة للشراء", "Workspace activity":"نشاط مساحة العمل", "People with access to this kitchen.":"الأشخاص الذين لديهم صلاحية الوصول إلى هذا المطبخ.", "Manage people":"إدارة الأشخاص", "Meals saved":"وجبات محفوظة", "Shopping items":"عناصر التسوق", "Low-stock alerts":"تنبيهات انخفاض المخزون", "Small, regular pantry updates make meal planning much easier for everyone.":"تحديث المخزون بانتظام يجعل تخطيط الوجبات أسهل للجميع.", "Your kitchen crew.":"فريق مطبخك.", "Manage household access and keep everyone's role clear.":"أدر صلاحيات الأسرة وحدد دور كل شخص.", "Invite someone":"دعوة شخص", "Total members":"إجمالي الأعضاء", "In this workspace":"في مساحة العمل هذه", "Active accounts":"الحسابات النشطة", "Ready to collaborate":"جاهزون للتعاون", "Invitations":"الدعوات", "Waiting to join":"في انتظار الانضمام", "Search people...":"ابحث عن الأشخاص...", "Role-based access":"صلاحيات حسب الدور", "PERSON":"الشخص", "ROLE":"الدور", "ACCESS":"الوصول", "Scoped access":"وصول محدد الصلاحيات", "No people found":"لم يتم العثور على أشخاص", "Try another name or email.":"جرّب اسماً أو بريداً إلكترونياً آخر.", "household accounts":"حسابات الأسرة", "Demo role controls — not connected to authentication":"إعدادات أدوار تجريبية — غير مرتبطة بالمصادقة", "Coordinate shared pantry items, meal plans and grocery lists.":"نسّق المخزون المشترك وخطط الوجبات وقوائم التسوق.", "Manage workspace settings, user roles, categories and system-level activity.":"أدر إعدادات مساحة العمل وأدوار المستخدمين والفئات ونشاط النظام.", "Manage personal or shared ingredients, favorite meals and shopping.":"أدر المكونات الشخصية أو المشتركة والوجبات المفضلة والتسوق.", "Invite a household member":"دعوة أحد أفراد الأسرة", "Add an email to the demo workspace. No real invitation is sent.":"أضف بريداً إلكترونياً إلى مساحة العرض. لن يتم إرسال دعوة حقيقية.", "Add invite":"إضافة دعوة", "Cancel":"إلغاء", "Sunday":"الأحد", "December":"ديسمبر", "A fresh week,":"أسبوع جديد،", "a happy kitchen.":"ومطبخ سعيد.", "Find your next favorite":"اعثر على وجبتك المفضلة التالية", "Shop only what's missing":"اشترِ ما ينقصك فقط", "Create your free space":"أنشئ مساحتك المجانية", "Start your kitchen journey":"ابدأ رحلتك في المطبخ", "Explore the demo":"استكشف النسخة التجريبية", "How it works":"كيف يعمل", "What you can do":"ما الذي يمكنك فعله", "A FRESH WAY TO PLAN YOUR MEALS":"طريقة جديدة لتخطيط وجباتك", "Your pantry, your meal ideas and your shopping list — all in one happy little place.":"مخزونك وأفكار وجباتك وقائمة التسوق في مكان واحد.", "A calmer kitchen starts here.":"يبدأ المطبخ الأكثر هدوءاً من هنا.", "Your pantry, sorted":"مخزونك منظم", "Everything in your kitchen,":"كل ما في مطبخك،", "working together.":"يعمل بتناغم.", "Know what's":"اعرف ما الموجود", "in your pantry.":"في مخزنك.", "Turn leftovers":"حوّل بقايا الطعام", "into lovely meals.":"إلى وجبات لذيذة.", "Shop smarter":"تسوّق بذكاء", "Lists that make":"قوائم تجعل التسوق", "sense in-store.":"أسهل في المتجر.", "Add what's on hand":"أضف ما هو متوفر", "Keep a simple, up-to-date list of your ingredients.":"احتفظ بقائمة بسيطة ومحدثة لمكوناتك.", "Build a tidy grocery list, organized by store aisle.":"أنشئ قائمة تسوق مرتبة حسب أقسام المتجر.", "Let's get cooking":"هيا إلى الطهي", "Your kitchen has":"مطبخك لديه", "potential.":"إمكانات كبيرة."
+    "My dashboard":"لوحة التحكم الخاصة بي", "Household overview":"نظرة عامة على الأسرة", "Shared pantry":"المخزن المشترك", "Shared meals":"الوجبات المشتركة", "Shared grocery list":"قائمة التسوق المشتركة", "Household members":"أفراد الأسرة", "Admin dashboard":"لوحة تحكم المسؤول", "User management":"إدارة المستخدمين", "Catalog & categories":"الكتالوج والفئات", "Workspaces":"مساحات العمل", "System activity":"نشاط النظام", "My grocery list":"قائمة التسوق الخاصة بي", "Find something delicious":"اكتشف وصفة شهية", "Open my pantry":"افتح مخزني الغذائي", "Made from what you have":"محضّر مما لديك", "Less waste, more wonder":"هدر أقل ومتعة أكثر", "Your pantry at a glance":"نظرة سريعة على مخزونك", "A little snapshot of what's on hand.":"لمحة عن المكونات المتوفرة لديك.", "View pantry":"عرض المخزن", "items need attention.":"عناصر تحتاج إلى الانتباه.", "Take a look before your next shop.":"تحقق منها قبل التسوق القادم.", "Review":"مراجعة", "A meal worth making":"وجبة تستحق التحضير", "A little inspiration from your kitchen.":"قليل من الإلهام من مطبخك.", "More ideas":"المزيد من الأفكار", "PANTRY MATCH":"مطابقة المخزون", "servings":"حصص", "Explore meal ideas":"استكشف أفكار الوجبات", "Shopping, made simple":"التسوق أصبح أسهل", "Your current list is ready when you are.":"قائمتك الحالية جاهزة متى أردت.", "Open list":"افتح القائمة", "items picked up":"عناصر تم شراؤها", "A few recent updates":"آخر التحديثات", "Stay in the loop with your kitchen.":"تابع كل جديد في مطبخك.", "See all":"عرض الكل", "Add to pantry":"إضافة إلى المخزن", "All items":"كل العناصر", "Vegetables":"الخضروات", "Dairy & Eggs":"الألبان والبيض", "Grains":"الحبوب", "Canned goods":"المعلبات", "INGREDIENT":"المكوّن", "CATEGORY":"الفئة", "QUANTITY":"الكمية", "STORAGE":"التخزين", "STATUS":"الحالة", "BEST BEFORE":"يفضل الاستهلاك قبل", "Nothing in this corner":"لا توجد عناصر هنا", "Try another search or add a new ingredient to your pantry.":"جرّب بحثاً آخر أو أضف مكوناً جديداً إلى مخزنك.", "Showing":"عرض", "ingredients":"مكونات", "Synced just now":"تمت المزامنة الآن", "A tiny tip for less food waste":"نصيحة صغيرة لتقليل هدر الطعام", "Your storage spots":"أماكن التخزين", "items":"عناصر", "YOUR LITTLE RECIPE BOX":"دفتر وصفاتك الصغير", "Good food is meant":"الطعام اللذيذ صُنع", "to":"من أجل", "shared.":"المشاركة.", "Your saved meals, ready for whenever inspiration strikes.":"وجباتك المحفوظة جاهزة عندما يأتيك الإلهام.", "Your kitchen, reimagined.":"مطبخك بصورة جديدة.", "A fresh batch of ideas":"مجموعة جديدة من الأفكار", "Demo recommendations":"اقتراحات تجريبية", "YOU HAVE":"لديك", "YOU'LL NEED":"ستحتاج إلى", "Save idea":"حفظ الفكرة", "Saved":"تم الحفظ", "Add missing items":"إضافة العناصر الناقصة", "Added to list":"أضيفت إلى القائمة", "A helpful starting point, not a strict recipe.":"اقتراح مفيد للبدء وليس وصفة إلزامية.", "Recent updates":"آخر التحديثات", "Your latest kitchen activity.":"أحدث أنشطة مطبخك.", "Personal details":"البيانات الشخصية", "Full name":"الاسم الكامل", "Email address":"البريد الإلكتروني", "Household name":"اسم الأسرة", "Your role":"دورك", "Kitchen preferences":"تفضيلات المطبخ", "Prefer quick meals":"تفضيل الوجبات السريعة", "Show low-stock reminders":"إظهار تنبيهات انخفاض المخزون", "Changes saved in this demo":"تم حفظ التغييرات في النسخة التجريبية", "Manage members":"إدارة الأعضاء", "Better together,":"معاً نكون أفضل،", "one meal at a time.":"وجبة بعد وجبة.", "Keep everyone in the loop, from what's in the fridge to what's on the shopping list.":"أبقِ الجميع على اطلاع بما في الثلاجة وقائمة التسوق.", "Pantry items":"عناصر المخزن", "Open grocery items":"عناصر التسوق المفتوحة",  "Across your shared kitchen":"في مطبخكم المشترك", "Ready to cook again":"جاهزة للطهي مجدداً", "Still to pick up":"لا تزال بحاجة للشراء", "Workspace activity":"نشاط مساحة العمل", "People with access to this kitchen.":"الأشخاص الذين لديهم صلاحية الوصول إلى هذا المطبخ.", "Manage people":"إدارة الأشخاص", "Meals saved":"وجبات محفوظة", "Shopping items":"عناصر التسوق", "Low-stock alerts":"تنبيهات انخفاض المخزون", "Small, regular pantry updates make meal planning much easier for everyone.":"تحديث المخزون بانتظام يجعل تخطيط الوجبات أسهل للجميع.", "Your kitchen crew.":"فريق مطبخك.", "Manage household access and keep everyone's role clear.":"أدر صلاحيات الأسرة وحدد دور كل شخص.", "Invite someone":"دعوة شخص", "Total members":"إجمالي الأعضاء", "In this workspace":"في مساحة العمل هذه", "Active accounts":"الحسابات النشطة", "Ready to collaborate":"جاهزون للتعاون", "Invitations":"الدعوات", "Waiting to join":"في انتظار الانضمام", "Search people...":"ابحث عن الأشخاص...", "Role-based access":"صلاحيات حسب الدور", "PERSON":"الشخص", "ROLE":"الدور", "ACCESS":"الوصول", "Scoped access":"وصول محدد الصلاحيات", "No people found":"لم يتم العثور على أشخاص", "Try another name or email.":"جرّب اسماً أو بريداً إلكترونياً آخر.", "household accounts":"حسابات الأسرة", "Demo role controls — not connected to authentication":"إعدادات أدوار تجريبية — غير مرتبطة بالمصادقة", "Coordinate shared pantry items, meal plans and grocery lists.":"نسّق المخزون المشترك وخطط الوجبات وقوائم التسوق.", "Manage workspace settings, user roles, categories and system-level activity.":"أدر إعدادات مساحة العمل وأدوار المستخدمين والفئات ونشاط النظام.", "Manage personal or shared ingredients, favorite meals and shopping.":"أدر المكونات الشخصية أو المشتركة والوجبات المفضلة والتسوق.", "Invite a household member":"دعوة أحد أفراد الأسرة", "Add an email to the demo workspace. No real invitation is sent.":"أضف بريداً إلكترونياً إلى مساحة العرض. لن يتم إرسال دعوة حقيقية.", "Add invite":"إضافة دعوة",  "Sunday":"الأحد", "December":"ديسمبر", "A fresh week,":"أسبوع جديد،", "a happy kitchen.":"ومطبخ سعيد.", "Find your next favorite":"اعثر على وجبتك المفضلة التالية", "Shop only what's missing":"اشترِ ما ينقصك فقط", "Create your free space":"أنشئ مساحتك المجانية", "Start your kitchen journey":"ابدأ رحلتك في المطبخ", "Explore the demo":"استكشف النسخة التجريبية", "How it works":"كيف يعمل", "What you can do":"ما الذي يمكنك فعله", "A FRESH WAY TO PLAN YOUR MEALS":"طريقة جديدة لتخطيط وجباتك", "Your pantry, your meal ideas and your shopping list — all in one happy little place.":"مخزونك وأفكار وجباتك وقائمة التسوق في مكان واحد.", "A calmer kitchen starts here.":"يبدأ المطبخ الأكثر هدوءاً من هنا.", "Your pantry, sorted":"مخزونك منظم", "Everything in your kitchen,":"كل ما في مطبخك،", "working together.":"يعمل بتناغم.", "Know what's":"اعرف ما الموجود", "in your pantry.":"في مخزنك.", "Turn leftovers":"حوّل بقايا الطعام", "into lovely meals.":"إلى وجبات لذيذة.", "Shop smarter":"تسوّق بذكاء", "Lists that make":"قوائم تجعل التسوق", "sense in-store.":"أسهل في المتجر.", "Add what's on hand":"أضف ما هو متوفر", "Keep a simple, up-to-date list of your ingredients.":"احتفظ بقائمة بسيطة ومحدثة لمكوناتك.", "Build a tidy grocery list, organized by store aisle.":"أنشئ قائمة تسوق مرتبة حسب أقسام المتجر.", "Let's get cooking":"هيا إلى الطهي", "Your kitchen has":"مطبخك لديه", "potential.":"إمكانات كبيرة."
 
   }
 };
@@ -25,91 +25,280 @@ const wordMaps: Record<"fr" | "ar", Record<string, string>> = {
   ar: Object.fromEntries([["a",""],["an",""],["the","ال"],["your","لك"],["my","لي"],["our","لنا"],["you","أنت"],["have","لديك"],["has","لديه"],["what","ما"],["with","مع"],["from","من"],["to","إلى"],["in","في"],["on","على"],["for","لـ"],["and","و"],["or","أو"],["of","من"],["by","بواسطة"],["at","في"],["is","هو"],["are","هم"],["be","يكون"],["this","هذا"],["that","ذلك"],["these","هذه"],["those","تلك"],["here","هنا"],["there","هناك"],["all","كل"],["some","بعض"],["more","المزيد"],["less","أقل"],["new","جديد"],["recent","حديث"],["latest","أحدث"],["fresh","طازج"],["little","قليل"],["small","صغير"],["favorite","مفضل"],["favorites","المفضلة"],["saved","محفوظ"],["save","احفظ"],["add","أضف"],["added","تمت الإضافة"],["edit","تعديل"],["delete","حذف"],["remove","إزالة"],["update","تحديث"],["changes","تغييرات"],["cancel","إلغاء"],["close","إغلاق"],["open","فتح"],["view","عرض"],["find","اعثر"],["search","بحث"],["show","إظهار"],["hide","إخفاء"],["manage","إدارة"],["invite","دعوة"],["people","أشخاص"],["person","شخص"],["member","عضو"],["members","أعضاء"],["user","مستخدم"],["users","مستخدمون"],["role","دور"],["roles","أدوار"],["admin","مدير"],["household","أسرة"],["workspace","مساحة"],["workspaces","مساحات العمل"],["dashboard","لوحة التحكم"],["overview","نظرة عامة"],["profile","ملف شخصي"],["account","حساب"],["accounts","حسابات"],["settings","إعدادات"],["activity","نشاط"],["system","النظام"],["status","الحالة"],["active","نشط"],["invited","مدعو"],["access","وصول"],["available","متاح"],["missing","ناقص"],["pantry","مخزون"],["kitchen","مطبخ"],["meal","وجبة"],["meals","وجبات"],["recipe","وصفة"],["recipes","وصفات"],["ingredient","مكون"],["ingredients","مكونات"],["grocery","التسوق"],["shopping","التسوق"],["list","قائمة"],["lists","قوائم"],["item","عنصر"],["items","عناصر"],["quantity","الكمية"],["unit","الوحدة"],["category","الفئة"],["categories","الفئات"],["aisle","قسم"],["aisles","أقسام"],["store","المتجر"],["section","قسم"],["produce","الخضروات والفواكه"],["vegetables","الخضروات"],["vegetable","خضار"],["fruit","فاكهة"],["fruits","فواكه"],["dairy","ألبان"],["eggs","بيض"],["egg","بيضة"],["grains","حبوب"],["pasta","معكرونة"],["canned","معلبات"],["goods","منتجات"],["bakery","مخبوزات"],["meat","لحوم"],["fish","أسماك"],["refrigerator","ثلاجة"],["fridge","الثلاجة"],["freezer","المجمد"],["storage","التخزين"],["best","أفضل"],["before","قبل"],["optional","اختياري"],["name","اسم"],["email","البريد الإلكتروني"],["password","كلمة المرور"],["full","كامل"],["personal","شخصي"],["details","بيانات"],["preferences","تفضيلات"],["quick","سريع"],["reminders","تذكيرات"],["reminder","تذكير"],["notification","إشعار"],["notifications","إشعارات"],["read","مقروء"],["unread","غير مقروء"],["just","منذ لحظات"],["now","الآن"],["yesterday","أمس"],["today","اليوم"],["sunday","الأحد"],["december","ديسمبر"],["welcome","مرحباً"],["back","عودة"],["start","ابدأ"],["create","أنشئ"],["free","مجاني"],["demo","تجريبي"],["mode","وضع"],["registration","التسجيل"],["sign","تسجيل"],["log","تسجيل"],["login","دخول"],["logout","خروج"],["remember","تذكر"],["agree","أوافق"],["terms","الشروط"],["privacy","الخصوصية"],["note","ملاحظة"],["characters","أحرف"],["minute","دقيقة"],["minutes","دقائق"],["day","يوم"],["days","أيام"],["hour","ساعة"],["hours","ساعات"],["ago","منذ"],["left","متبقٍ"],["picked","تم شراؤه"],["ready","جاهز"],["waiting","بانتظار"],["join","الانضمام"],["total","إجمالي"],["count","عدد"],["around","حول"],["table","المائدة"],["together","معاً"],["better","أفضل"],["one","واحد"],["time","مرة"],["each","كل"],["keep","حافظ"],["track","تابع"],["know","اعرف"],["use","استخدم"],["used","مستخدم"],["waste","هدر"],["food","طعام"],["good","جيد"],["delicious","لذيذ"],["lovely","شهي"],["enjoy","استمتع"],["cook","اطبخ"],["cooking","الطهي"],["plan","خطط"],["planning","تخطيط"],["idea","فكرة"],["ideas","أفكار"],["something","شيئاً"],["based","اعتماداً"],["already","بالفعل"],["trip","رحلة"],["next","التالي"],["grouped","مرتبة"],["sorted","مرتبة"],["order","ترتيب"],["organized","منظمة"],["progress","تقدم"],["smart","ذكي"],["smarter","بذكاء"],["simple","بسيط"],["simply","ببساطة"],["everyday","يومي"],["daily","يومياً"],["calm","هادئ"],["calmer","أكثر هدوءاً"],["happy","سعيد"],["happier","أسعد"],["leftovers","بقايا"],["try","جرّب"],["another","آخر"],["different","مختلف"],["filter","تصفية"],["invitation","دعوة"],["catalog","كتالوج"],["manager","مسؤول"],["shared","مشترك"],["coordinate","نسّق"],["permissions","صلاحيات"],["enforce","فرض"],["production","الإنتاج"],["later","لاحقاً"],["connected","متصل"],["authentication","المصادقة"],["maintain","إدارة"],["reorder","إعادة ترتيب"],["shown","معروض"],["drag","سحب"],["drop","إفلات"],["can","يمكن"],["sent","مرسل"],["collaborate","التعاون"],["low","منخفض"],["stock","المخزون"],["alerts","تنبيهات"],["address","عنوان"],["example","مثال"],["reordering","إعادة الترتيب"],["usually","عادةً"],["groceries","مشتريات"],["chilled","مبردة"],["refrigerated","مبردة"],["condiments","توابل"],["invited","مدعو"],["role","دور"],["review","مراجعة"],["monitor","راقب"],["configuration","إعدادات"],["settings","إعدادات"],["coordinate","نسّق"],["ingredients","المكونات"],["personal","شخصي"],["manager","مسؤول"],["plans","خطط"],["invitations","دعوات"],["aisle","قسم"],["store","متجر"],["section","قسم"],["start","ابدأ"],["finish","أنهِ"],["here","هنا"],["main","رئيسي"],["navigation","التنقل"],["companion","رفيق"],["made","صنع"],["care","عناية"],["feature","ميزة"],["features","مزايا"],["everything","كل شيء"],["working","يعمل"],["room","مكان"],["potential","إمكانات"],["plate","طبق"],["fuss","تعقيد"],["three","ثلاث"],["steps","خطوات"],["sense","معنى"],["shop","تسوق"],["fresh","طازج"],["vegetable","خضار"],["tomato","طماطم"],["tomatoes","طماطم"],["spinach","سبانخ"],["chickpeas","حمص"],["chickpea","حمص"],["rice","أرز"],["egg","بيض"],["eggs","بيض"],["olive","زيتون"],["oil","زيت"],["yogurt","زبادي"],["greek","يوناني"],["basil","ريحان"],["parsley","بقدونس"],["lemon","ليمون"],["lemons","ليمون"],["avocado","أفوكادو"],["feta","فيتا"],["onion","بصل"],["red","أحمر"],["garlic","ثوم"],["paprika","بابريكا"],["bread","خبز"],["sourdough","مخمر"],["vegetable","خضروات"],["stock","مرق"],["bowl","وعاء"],["golden","ذهبي"],["garden","حديقة"],["creamy","كريمي"],["toast","خبز محمص"],["mediterranean","متوسطي"],["shakshuka","شكشوكة"],["skillet","مقلاة"],["breakfast","إفطار"],["dinner","عشاء"],["lunch","غداء"],["servings","حصص"],["pcs","قطع"],["cans","علب"],["packs","عبوات"],["loaf","رغيف"],["tub","علبة"],["bulb","رأس"],["bunch","حزمة"],["needs","تحتاج"],["attention","الانتباه"],["fridge","الثلاجة"],["freezer","المجمد"],["produce","خضروات وفواكه"],["meat","لحوم"],["dairy","ألبان"],["grains","حبوب"],["canned","معلبات"],["bakery","مخبوزات"],["household","منزلية"],["weekly","أسبوعي"],["reset","بداية جديدة"],["seasonal","موسمي"],["bright","ملون"],["filling","مشبع"],["herbs","أعشاب"],["lemony","بالليمون"],["drizzle","رذاذ"],["soft","طري"],["simmered","مطهو"],["rich","غني"],["sauce","صلصة"],["pepper","فلفل"],["comforting","مريح"],["wilted","ذابلة"],["greens","خضروات ورقية"],["crunchy","مقرمش"],["topped","مغطى"],["juicy","طازج"],["uses","يستخدم"],["sit","يبقى"],["happening","يحدث"],["current","حالي"],["checked","محدد"],["off","منتهٍ"],["bring","أحضر"],["reusable","قابلة لإعادة الاستخدام"],["bags","أكياس"],["check","تحقق"],["leave","تغادر"],["take","خذ"],["tick","حدد"],["wins","إنجازات"],["easier","أسهل"],["organize","نظم"],["need","تحتاج"],["smooth","سلس"],["caught","اطلعت"],["loop","اطلاع"],["remember","تذكر"],["least","الأقل"],["finish","أنهى"],["waiting","بانتظار"],["admin","مدير"],["accounts","حسابات"],["invitation","دعوة"],["invited","مدعو"],["collaboration","تعاون"],["updates","تحديثات"],["caught","تابعت"],["remaining","متبقٍ"],["about","حوالي"],["g","غ"],["kg","كغ"],["ml","مل"],["l","لتر"],["example","مثال"],["new","جديد"],["category","فئة"],["ingredient","مكون"],["unit","وحدة"],["amount","كمية"],["expiry","انتهاء"],["optional","اختياري"],["cans","علب"],["packs","عبوات"],["available","متوفر"],["missing","ناقص"],["all","الكل"],["meal","وجبة"],["recipe","وصفة"],["saved","محفوظ"],["favorites","المفضلة"],["notifications","إشعارات"],["profile","الملف الشخصي"],["dashboard","لوحة التحكم"],["home","الرئيسية"],["role","دور"],["workspaces","مساحات العمل"],["activity","نشاط"],["system","النظام"],["catalog","الكتالوج"],["aisles","الأقسام"],["household","الأسرة"],["space","مساحة"],["personal","شخصي"],["shared","مشترك"],["my","لي"],["your","لك"],["log","تسجيل"],["out","خروج"],["welcome","مرحباً"],["start","ابدأ"],["journey","رحلة"],["explore","استكشف"],["good","جيد"],["food","طعام"],["less","أقل"],["enjoy","استمتع"],["more","أكثر"],["make","اجعل"],["room","مكان"],["delicious","لذيذ"],["potential","إمكانات"],["calm","هادئ"],["calmer","أكثر هدوءاً"],["happier","أسعد"],["shopping","التسوق"],["thrifty","موفر"],["leftovers","بقايا"],["ideas","أفكار"],["simple","بسيط"],["quick","سريع"],["plan","خطط"],["plate","طبق"],["fuss","تعقيد"],["three","ثلاث"],["steps","خطوات"],["one","واحد"],["together","معاً"],["table","مائدة"],["around","حول"],["fresh","طازج"],["today","اليوم"],["kitchen","المطبخ"],["welcome","مرحباً"],["back","بعودتك"],["name","اسم"],["full","كامل"],["email","البريد الإلكتروني"],["address","العنوان"],["password","كلمة المرور"],["hide","إخفاء"],["show","إظهار"],["language","اللغة"],["choose","اختر"],["menu","القائمة"],["open","فتح"],["close","إغلاق"],["search","بحث"],["main","الرئيسية"],["navigation","التنقل"],["notification","إشعار"],["read","مقروء"],["mark","حدد"],["all","الكل"],["no","لا"],["found","تم العثور"],["try","جرّب"],["another","آخر"],["different","مختلف"],["filter","تصفية"],["waiting","انتظار"],["join","انضمام"],["invited","مدعو"],["active","نشط"],["members","أعضاء"],["total","إجمالي"],["accounts","حسابات"],["role","دور"],["access","وصول"],["people","أشخاص"],["new","جديد"],["updates","تحديثات"],["recent","أخيرة"],["activity","نشاط"],["latest","أحدث"],["changes","تغييرات"],["system","نظام"],["registered","مسجلون"],["monitor","راقب"],["settings","إعدادات"],["manage","أدر"],["workspace","مساحة العمل"],["household","الأسرة"],["manager","مسؤول"],["admin","مدير"],["review","راجع"],["personal","شخصي"],["ingredients","المكونات"],["favorite","المفضل"],["shopping","التسوق"],["list","قائمة"],["catalog","الكتالوج"],["categories","الفئات"],["store","المتجر"],["aisle","قسم"],["aisles","أقسام"],["order","ترتيب"],["usually","عادةً"],["drag","اسحب"],["drop","أفلت"],["later","لاحقاً"],["demo","تجريبي"],["authentication","المصادقة"],["permissions","الصلاحيات"],["production","الإنتاج"],["real","حقيقي"],["connected","متصل"],["invite","ادعُ"],["someone","شخصاً"],["email","بريد إلكتروني"],["no","لا"],["sent","أرسل"],["invitation","دعوة"],["ready","جاهز"],["collaborate","التعاون"],["people","أشخاص"],["around","حول"],["your","لك"],["table","مائدتك"],["crew","فريق"],["household","أسرة"],["shared","مشترك"],["pantry","مخزون"],["meal","وجبة"],["plans","خطط"],["grocery","التسوق"],["items","عناصر"],["favorite","مفضل"],["meals","وجبات"],["low","منخفض"],["alerts","تنبيهات"],["stock","المخزون"],["fridge","الثلاجة"],["list","قائمة"],["current","الحالية"],["picked","تم شراؤها"],["progress","تقدم"],["trip","التسوق"],["bags","أكياس"],["reusable","قابلة لإعادة الاستخدام"],["check","تحقق"],["leave","تغادر"],["take","خذ"],["time","وقتك"],["tick","حدد"],["things","الأشياء"],["wins","إنجازات"],["items","عناصر"],["grouped","مرتبة"],["aisle","قسم"],["easier","أسهل"],["organize","نظم"],["need","تحتاج"],["sorted","مرتبة"],["ready","جاهز"],["next","القادم"],["shop","التسوق"],["make","اجعل"],["use","استخدم"],["waste","الهدر"],["less","أقل"],["enjoy","استمتع"],["more","أكثر"],["good","جيد"],["food","الطعام"],["lovely","لذيذ"],["happy","سعيد"],["calmer","أهدأ"],["begins","يبدأ"],["here","هنا"],["whole","كامل"],["little","قليل"],["snapshot","لمحة"],["on","في"],["hand","متوفر"],["glance","نظرة"],["health","حالة"],["stocked","متوفر"],["need","تحتاج"],["attention","الانتباه"],["before","قبل"],["next","القادم"],["shop","التسوق"],["items","عناصر"],["picked","تم شراؤها"],["saved","محفوظة"],["whenever","عندما"],["inspiration","الإلهام"],["strikes","يأتي"],["stay","ابق"],["in","في"],["loop","اطلاع"],["few","بعض"],["updates","تحديثات"],["latest","أحدث"],["none","لا توجد"],["just","الآن"],["ago","منذ"],["yesterday","أمس"],["days","أيام"],["spinach","سبانخ"],["running","ينفد"],["low","منخفض"],["left","متبقي"],["fridge","الثلاجة"],["shopping","التسوق"],["list","قائمة"],["weekly","أسبوعية"],["has","تحتوي"],["items","عناصر"],["by","حسب"],["aisle","قسم"],["new","جديد"],["idea","فكرة"],["waiting","بانتظار"],["try","جرب"],["golden","ذهبي"],["bowl","وعاء"],["with","مع"],["pantry","المخزون"],["updated","محدث"],["household","الأسرة"],["manager","المسؤول"],["stock","المخزون"],["fresh","طازج"],["meal","وجبة"],["ideas","أفكار"],["suggestions","اقتراحات"],["demo","تجريبي"],["recommendations","اقتراحات"],["sample","نموذجية"],["front","واجهة"],["end","أمامية"],["flask","Flask"],["ai","ذكاء اصطناعي"],["service","خدمة"],["replace","استبدال"],["when","عند"],["api","API"],["connected","ربط"],["title","عنوان"],["description","وصف"],["duration","مدة"],["servings","حصص"],["recipe","وصفة"],["meal","وجبة"],["ingredients","مكونات"],["favorite","مفضلة"],["golden","ذهبي"],["tomato","طماطم"],["chickpea","حمص"],["chickpeas","حمص"],["garden","حديقة"],["shakshuka","شكشوكة"],["creamy","كريمي"],["spinach","سبانخ"],["rice","أرز"],["mediterranean","متوسطي"],["toast","خبز محمص"],["bowl","وعاء"],["fresh","طازج"],["seasonal","موسمي"],["cozy","مريح"],["one","واحدة"],["pan","مقلاة"],["bright","زاهي"],["filling","مشبع"],["herbs","أعشاب"],["lemony","بالليمون"],["drizzle","رذاذ"],["soft","طري"],["eggs","بيض"],["simmered","مطهو"],["rich","غني"],["pepper","فلفل"],["sauce","صلصة"],["comforting","مريح"],["wilted","ذابلة"],["greens","خضروات ورقية"],["little","قليل"],["garlic","ثوم"],["crunchy","مقرمش"],["sourdough","مخمر"],["topped","مغطى"],["juicy","طازج"],["olive","زيتون"],["oil","زيت"],["uses","يستخدم"],["sit","يبقى"],["still","ما زال"],["fresh","طازج"],["quick","سريع"],["already","بالفعل"],["have","لديك"],["on","على"],["hand","متوفر"],["seasonal","موسمي"],["cherry","كرزية"],["tomatoes","طماطم"],["basmati","بسمتي"],["free","حر"],["range","تربية"],["baby","صغير"],["greek","يوناني"],["yogurt","زبادي"],["red","أحمر"],["onion","بصل"],["lemon","ليمون"],["lemons","ليمون"],["parsley","بقدونس"],["basil","ريحان"],["vegetable","خضروات"],["stock","مرق"],["paprika","بابريكا"],["feta","فيتا"],["avocado","أفوكادو"],["bread","خبز"],["pcs","قطع"],["cans","علب"],["packs","عبوات"],["loaf","رغيف"],["tub","علبة"],["bulb","رأس"],["bunch","حزمة"],["g","غ"],["kg","كغ"],["ml","مل"],["l","لتر"],["here's","إليك"],["what's","ما"],["see","شاهد"],["clearer","أوضح"],["every","كل"],["well","بشكل جيد"],["run","يعمل"],["sync","مزامنة"],["how","كيف"],["much","كثيراً"],["top","أعلى"],["get","احصل على"],["built","مبني"],["lot","كثيراً"],["taste","مذاق"],["thing","شيء"],["tracked","متتبع"],["restock","إعادة التخزين"],["spots","أماكن"],["move","انقل"],["nearest","الأقرب"],["date","تاريخ"],["future","المستقبل"],["will","سوف"],["grateful","ممتن"],["toggle","تبديل"],["let's","هيا"],["it","ذلك"],["we","نحن"],["look","انظر"],["then","ثم"],["suggest","اقترح"],["most","معظم"],["them","هم"],["complicated","معقد"],["required","مطلوب"],["think","فكر"],["as","كما"],["go","اذهب"],["browser","المتصفح"],["across","عبر"],["peaceful","هادئ"],["since","منذ"],["green","أخضر"],["match","تطابق"],["tracked","متتبع"],["restock","إعادة التخزين"],["spots","أماكن"],["nearest","الأقرب"],["future","المستقبل"],["taste","مذاق"],["thing","شيء"],["every","كل"],["up","محدث"],["here","هنا"],["get","احصل على"],["built","مبني"],["all","كل"],["in","في"],["at","في"],["it","ذلك"]]),
 };
 
-type LanguageContextValue = { language: Language; setLanguage: (language: Language) => void };
-const LanguageContext = createContext<LanguageContextValue>({ language: "en", setLanguage: () => {} });
+type LanguageContextValue = {
+  language: Language;
+  setLanguage: (language: Language) => void;
+};
 
-export function LanguageProvider({ children }: { children: ReactNode }) {
+const LanguageContext = createContext<LanguageContextValue>({
+  language: "en",
+  setLanguage: () => {},
+});
+
+export function LanguageProvider({
+  children,
+}: {
+  children: ReactNode;
+}) {
   const [language, setLanguageState] = useState<Language>("en");
+
+  // Load saved language
   useEffect(() => {
-    const saved = window.localStorage.getItem("rr-language") as Language | null;
-    if (saved === "en" || saved === "fr" || saved === "ar") setLanguageState(saved);
+    const saved = window.localStorage.getItem("rr-language");
+
+    if (saved === "en" || saved === "fr" || saved === "ar") {
+      setLanguageState(saved);
+    }
   }, []);
+
+  // Apply translations
   useEffect(() => {
     document.documentElement.lang = language;
     document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
     document.documentElement.dataset.language = language;
+
     const lastText = new WeakMap<Text, string>();
-    const originalAttributes = new WeakMap<Element, Map<string, string>>();
-    const lastAttributes = new WeakMap<Element, Map<string, string>>();
-    const dictionary = language === "en" ? {} : { ...dictionaries[language], ...extraPhrases[language] };
-    const words = language === "en" ? {} : wordMaps[language];
-    const preserveCase = (source: string, translated: string) => {
-      if (source === source.toUpperCase()) return translated.toLocaleUpperCase(language === "fr" ? "fr" : "ar");
-      if (source.length && source[0] === source[0].toUpperCase() && source[0] !== source[0].toLowerCase()) return translated.charAt(0).toLocaleUpperCase(language === "fr" ? "fr" : "ar") + translated.slice(1);
+
+    const originalAttributes = new WeakMap<
+      Element,
+      Map<string, string>
+    >();
+
+    const lastAttributes = new WeakMap<
+      Element,
+      Map<string, string>
+    >();
+
+    const dictionary: Record<string, string> =
+      language === "en"
+        ? {}
+        : {
+            ...dictionaries[language],
+            ...extraPhrases[language],
+          };
+
+    const words: Record<string, string> =
+      language === "en" ? {} : wordMaps[language];
+
+    // Preserve uppercase and capitalized words
+    const preserveCase = (
+      source: string,
+      translated: string
+    ): string => {
+      if (source === source.toUpperCase()) {
+        return translated.toLocaleUpperCase(language);
+      }
+
+      if (
+        source.length > 0 &&
+        source[0] === source[0].toUpperCase() &&
+        source[0] !== source[0].toLowerCase()
+      ) {
+        return (
+          translated.charAt(0).toLocaleUpperCase(language) +
+          translated.slice(1)
+        );
+      }
+
       return translated;
     };
-    const translateText = (source: string) => {
-      if (language === "en" || !source.trim()) return source;
+
+    // Translate text
+    const translateText = (source: string): string => {
+      if (language === "en" || !source.trim()) {
+        return source;
+      }
+
       const trimmed = source.trim();
+
       const direct = dictionary[trimmed];
-      const translated = direct ?? trimmed.replace(/[A-Za-z]+(?:['’][A-Za-z]+)?/g, (token) => {
-        const key = token.toLowerCase().replace(/[’]/g, "'");
-        const value = words[key];
-        return value === undefined ? token : preserveCase(token, value);
-      });
+
+      const translated =
+        direct ??
+        trimmed.replace(
+          /[A-Za-z]+(?:['’][A-Za-z]+)?/g,
+          (token: string) => {
+            const key = token.toLowerCase().replace(/[’]/g, "'");
+            const value = words[key];
+
+            return value === undefined
+              ? token
+              : preserveCase(token, value);
+          }
+        );
+
       const start = source.indexOf(trimmed);
-      return source.slice(0, start) + translated + source.slice(start + trimmed.length);
+
+      return (
+        source.slice(0, start) +
+        translated +
+        source.slice(start + trimmed.length)
+      );
     };
-    const translateTextNode = (node: Text) => {
-      const current = node.nodeValue || "";
+
+    // Translate text nodes
+    const translateTextNode = (node: Text): void => {
+      const current = node.nodeValue ?? "";
       const previous = lastText.get(node);
-      if (!originalText.has(node) || (previous !== undefined && current !== previous)) originalText.set(node, current);
-      const translated = translateText(originalText.get(node) || "");
-      if (current !== translated) node.nodeValue = translated;
+
+      if (
+        !originalText.has(node) ||
+        (previous !== undefined && current !== previous)
+      ) {
+        originalText.set(node, current);
+      }
+
+      const original = originalText.get(node) ?? "";
+      const translated = translateText(original);
+
+      if (current !== translated) {
+        node.nodeValue = translated;
+      }
+
       lastText.set(node, translated);
     };
-    const translateAttributes = (element: Element) => {
-      // Preserve source option values: form state uses these English enum values.
-      if (element.tagName === "OPTION" && !element.hasAttribute("value")) {
+
+    // Translate element attributes
+    const translateAttributes = (element: Element): void => {
+      // Keep original option values for form state
+      if (
+        element.tagName === "OPTION" &&
+        !element.hasAttribute("value")
+      ) {
         const label = element.textContent?.trim();
-        if (label) element.setAttribute("value", label);
+
+        if (label) {
+          element.setAttribute("value", label);
+        }
       }
+
       let originals = originalAttributes.get(element);
-      if (!originals) { originals = new Map(); originalAttributes.set(element, originals); }
+
+      if (!originals) {
+        originals = new Map<string, string>();
+        originalAttributes.set(element, originals);
+      }
+
       let lasts = lastAttributes.get(element);
-      if (!lasts) { lasts = new Map(); lastAttributes.set(element, lasts); }
-      for (const attr of ["placeholder", "aria-label", "title"]) {
+
+      if (!lasts) {
+        lasts = new Map<string, string>();
+        lastAttributes.set(element, lasts);
+      }
+
+      const attributes = ["placeholder", "aria-label", "title"];
+
+      for (const attr of attributes) {
         const current = element.getAttribute(attr);
+
         if (current === null) continue;
+
         const previous = lasts.get(attr);
-        if (!originals.has(attr) || (previous !== undefined && current !== previous)) originals.set(attr, current);
-        const translated = translateText(originals.get(attr) || current);
-        if (current !== translated) element.setAttribute(attr, translated);
+
+        if (
+          !originals.has(attr) ||
+          (previous !== undefined && current !== previous)
+        ) {
+          originals.set(attr, current);
+        }
+
+        const original = originals.get(attr) ?? current;
+        const translated = translateText(original);
+
+        if (current !== translated) {
+          element.setAttribute(attr, translated);
+        }
+
         lasts.set(attr, translated);
       }
     };
-    const translateTree = (root: Node) => {
-      if (root.nodeType === Node.TEXT_NODE) { translateTextNode(root as Text); return; }
-      if (root.nodeType === Node.ELEMENT_NODE) translateAttributes(root as Element);
-      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+
+    // Translate an entire DOM tree
+    const translateTree = (root: Node): void => {
+      if (root.nodeType === Node.TEXT_NODE) {
+        translateTextNode(root as Text);
+        return;
+      }
+
+      if (root.nodeType === Node.ELEMENT_NODE) {
+        translateAttributes(root as Element);
+      }
+
+      const walker = document.createTreeWalker(
+        root,
+        NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT
+      );
+
       let node: Node | null;
+
       while ((node = walker.nextNode())) {
-        if (node.nodeType === Node.TEXT_NODE) translateTextNode(node as Text);
-        else if (node.nodeType === Node.ELEMENT_NODE) translateAttributes(node as Element);
+        if (node.nodeType === Node.TEXT_NODE) {
+          translateTextNode(node as Text);
+        } else if (node.nodeType === Node.ELEMENT_NODE) {
+          translateAttributes(node as Element);
+        }
       }
     };
+
+    // Translate existing page
     translateTree(document.body);
+
+    // Observe dynamically added or changed elements
     const observer = new MutationObserver((records) => {
       for (const record of records) {
-        if (record.type === "characterData" && record.target.nodeType === Node.TEXT_NODE) translateTextNode(record.target as Text);
-        else if (record.type === "attributes" && record.target.nodeType === Node.ELEMENT_NODE) translateAttributes(record.target as Element);
-        else record.addedNodes.forEach((node) => { if (node.nodeType === Node.ELEMENT_NODE || node.nodeType === Node.TEXT_NODE) translateTree(node); });
+        if (
+          record.type === "characterData" &&
+          record.target.nodeType === Node.TEXT_NODE
+        ) {
+          translateTextNode(record.target as Text);
+        } else if (
+          record.type === "attributes" &&
+          record.target.nodeType === Node.ELEMENT_NODE
+        ) {
+          translateAttributes(record.target as Element);
+        } else if (record.type === "childList") {
+          record.addedNodes.forEach((node) => {
+            if (
+              node.nodeType === Node.ELEMENT_NODE ||
+              node.nodeType === Node.TEXT_NODE
+            ) {
+              translateTree(node);
+            }
+          });
+        }
       }
     });
-    observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ["placeholder", "aria-label", "title"] });
-    return () => observer.disconnect();
+
+    observer.observe(document.body, {
+      childList: true,
+      subtree: true,
+      characterData: true,
+      attributes: true,
+      attributeFilter: ["placeholder", "aria-label", "title"],
+    });
+
+    return () => {
+      observer.disconnect();
+    };
   }, [language]);
-  const value = useMemo(() => ({ language, setLanguage: (next: Language) => { window.localStorage.setItem("rr-language", next); setLanguageState(next); } }), [language]);
-  return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
+
+  // Context value
+  const value = useMemo(
+    () => ({
+      language,
+      setLanguage: (next: Language) => {
+        window.localStorage.setItem("rr-language", next);
+        setLanguageState(next);
+      },
+    }),
+    [language]
+  );
+
+  return (
+    <LanguageContext.Provider value={value}>
+      {children}
+    </LanguageContext.Provider>
+  );
 }
+
 export const useLanguage = () => useContext(LanguageContext);
