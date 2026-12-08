@@ -35,7 +35,6 @@ const authMiddleware = (
 
         req.user = decoded as JwtPayload & {
     userId: string;
-    role?: string;
 };
 
         next();
@@ -46,5 +45,6 @@ const authMiddleware = (
         });
     }
 };
+
 
 export default authMiddleware;

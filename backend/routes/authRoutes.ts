@@ -2,6 +2,7 @@ import express from "express";
 import User from "../models/user";
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
+import authMiddleware from "../middleware/authMiddleware";
 
 const router = express.Router();
 
@@ -119,6 +120,31 @@ router.post("/login", async (req, res) => {
     } catch (error) {
         console.error("Login error:", error);
 
+        return res.status(500).json({
+            message: "Server error"
+        });
+    }
+});
+router.get("/me", authMiddleware, async (req, res) => {
+    try {
+        const user = await User.findById(req.user?.userId).select("-password");
+
+        if (!user || !user.isActive) {
+            return res.status(404).json({
+                message: "User not found"
+            });
+        }
+
+        return res.status(200).json({
+            user: {
+                id: user._id,
+                name: user.name,
+                email: user.email,
+                role: user.role
+            }
+        });
+
+    } catch (error) {
         return res.status(500).json({
             message: "Server error"
         });
