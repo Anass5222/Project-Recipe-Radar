@@ -21,10 +21,20 @@ import {
 } from "./Services/expiryNotificationService";
 
 const app = express();
+const allowedOrigins = [
+    "http://localhost:3001",
+    "http://localhost:3000",
+    process.env.FRONTEND_URL
+].filter(Boolean);
 
-// Middleware
 app.use(cors({
-    origin: "http://localhost:3001",
+    origin: (origin, callback) => {
+        if (!origin || allowedOrigins.includes(origin)) {
+            callback(null, true);
+        } else {
+            callback(new Error("Not allowed by CORS"));
+        }
+    },
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"]
 }));
